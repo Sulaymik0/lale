@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лале: кольца в османском стиле</title>
+<meta name="description" content="Кольца в османском стиле: мужские и женские, из золота, серебра, титана и вольфрама: помолвочные, обручальные, печатки и на каждый день.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Lora:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="ogee" clipPathUnits="objectBoundingBox"><path d="M0 1V.3C0 .2.1.15.24.105C.37.065.46.045.5 0C.54.045.63.065.76.105C.9.15 1 .2 1 .3V1Z"/></clipPath></svg>
+<a class="skip" href="#home">Перейти к содержанию</a>
+
+<header class="top">
+  <a class="logo" href="index.html" data-shop-name>Лале</a>
+  <nav aria-label="Главное меню">
+    <a href="index.html" aria-current="page">Главная</a>
+    <a href="katalog.html">Каталог</a>
+    <a href="index.html#size">Размер</a>
+    <a href="index.html#delivery">Доставка</a>
+  </nav>
+  <button class="cart-btn" id="cartOpen" type="button">Корзина <span id="cartCount" hidden></span></button>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <img src="images/fon.webp" width="2200" height="2200" alt="Серебряный перстень с бирюзой на камне">
+    <img class="bloom" src="images/siyanie.webp" width="1100" height="1100" alt="">
+    <div class="light" id="light" aria-hidden="true"></div>
+    <div class="hero-text">
+      <h1>Кольца для мужчин <br>и женщин</h1>
+      <blockquote>
+        <p>«Положи меня, как&nbsp;печать,<br> на&nbsp;сердце твоё,<br> как&nbsp;перстень, на&nbsp;руку твою»</p>
+        <footer>Царь Соломон, Песнь песней</footer>
+      </blockquote>
+      <div class="hero-btns">
+        <a class="btn" href="katalog.html?dlya=women">Женские</a>
+        <a class="btn ghost" href="katalog.html?dlya=men">Мужские</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap" id="popular">
+    <div class="pop-head">
+      <h2>Популярные кольца</h2>
+      <a href="katalog.html">Весь каталог</a>
+    </div>
+    <ul class="strip" id="popGrid"></ul>
+  </section>
+
+  <section class="seal" id="imya">
+    <div class="wrap seal-in">
+      <div class="seal-view" aria-hidden="true">
+        <svg width="0" height="0" style="position:absolute"><defs><g id="sprig"><path d="M-92 0C-60-16-34-16-14-4M92 0C60-16 34-16 14-4" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M0 12C-15 4-15-14-9-26L-3-13L0-30L3-13L9-26C15-14 15 4 0 12Z" fill="currentColor"/><path d="M-54-11q-3-17-20-17q1 15 20 17M54-11q3-17 20-17q-1 15-20 17" fill="currentColor"/></g></defs></svg>
+        <img id="sRing" src="images/imya-oniks.webp" width="1000" height="1000" alt="">
+        <svg viewBox="0 0 1000 1000" id="sStone"></svg>
+        <span class="spark" id="spark"></span>
+      </div>
+      <form id="sealForm" novalidate>
+        <h2>Перстень с вашим именем</h2>
+        <div class="field">
+          <label for="sName">Имя на камне</label>
+          <input id="sName" type="text" maxlength="10" autocomplete="off" placeholder="Лале" aria-describedby="sNameErr">
+          <p class="err" id="sNameErr" role="alert"></p>
+        </div>
+        <fieldset><legend>Камень</legend><div class="choice stones" id="sStones"></div></fieldset>
+        <div class="seal-buy">
+          <div><label for="sSize">Размер</label><select id="sSize" aria-describedby="sSizeErr"></select><p class="err" id="sSizeErr" role="alert"></p></div>
+          <p class="price" id="sPrice" aria-live="polite"></p>
+        </div>
+        <button class="btn wide" type="submit">В корзину</button>
+        <p class="muted">Обмену не подлежит. <a href="#size">Узнать размер</a></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="size" id="size">
+    <div class="wrap dial-in">
+      <div class="dial-text dial-head">
+        <h2>Поймайте свой размер</h2>
+        <div class="seg" role="group" aria-label="Как измерить">
+          <button type="button" data-way="ring" aria-pressed="true">Кольцо есть</button>
+          <button type="button" data-way="strip" aria-pressed="false">Кольца нет</button>
+        </div>
+      </div>
+      <div class="dial" id="dial" aria-hidden="true">
+        <svg viewBox="0 0 400 400" id="dialSvg"></svg>
+        <div class="live" id="live"><div id="liveIn"></div></div>
+      </div>
+      <div class="dial-text dial-steps">
+        <div id="stepCoin">
+          <h3>Сначала настройте экран</h3>
+          <p>Приложите к кругу золотистую монету 10&nbsp;₽ (22&nbsp;мм) и подгоните круг под неё.</p>
+          <label class="vh" for="coin">Величина монеты на экране</label>
+          <input id="coin" type="range" min="2.6" max="8" step="0.01">
+          <button class="btn" type="button" id="coinOk">Монета совпала</button>
+        </div>
+        <div id="stepRing" hidden>
+          <h3>Теперь кольцо</h3>
+          <p>Приложите кольцо к кругу. Узор должен заполнить его изнутри.</p>
+          <label class="vh" for="ringSize">Размер кольца</label>
+          <input id="ringSize" type="range" min="14" max="23" step="0.5" value="17">
+          <button class="link" type="button" id="coinAgain">Настроить экран заново</button>
+        </div>
+        <div id="stepStrip" hidden>
+          <h3>Возьмите полоску бумаги</h3>
+          <p>Оберните палец и измерьте длину линейкой. Лучше вечером.</p>
+          <label for="mm">Длина полоски, мм</label>
+          <input id="mm" type="text" inputmode="decimal" autocomplete="off" placeholder="53" aria-describedby="mmErr">
+          <p class="err" id="mmErr" role="alert"></p>
+        </div>
+
+        <div class="dial-res" id="dialRes" hidden>
+          <p aria-live="polite">Ваш размер <strong id="sizeOut"></strong></p>
+          <button class="btn" type="button" id="keep">Запомнить размер</button>
+        </div>
+        <p id="keepDone" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="delivery">
+      <h2>Как заказать</h2>
+      <ol class="way" aria-label="Как проходит заказ">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a6.2 6.2 0 1 0 .01 0M9 3h6l2 2.4-5 4-5-4z"/></svg><b>Выбираете кольцо</b></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-4.5 4v-4H4zM8 9h8M8 12h5"/></svg><b>Отправляете заказ</b></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M7.5 15h3"/></svg><b>Договариваемся</b></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8"/></svg><b>Получаете кольцо</b></li>
+      </ol>
+    <p class="ask" id="ask" hidden><span>Есть вопрос?</span> <a class="btn" id="askTg" target="_blank" rel="noopener">Написать в Telegram</a></p>
+    <div class="faq">
+      <details><summary>Доставка и оплата</summary><p>Привезёт курьер или заберёте в пункте выдачи. Цену доставки и способ оплаты назовём до отправки.</p></details>
+      <details><summary>Размер не подошёл</summary><p>Не носите кольцо, сохраните бирку и напишите нам. Кольца с гравировкой или именем обмену не подлежат.</p></details>
+    </div>
+  </section>
+</main>
+
+<div class="city" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <p class="logo" data-shop-name>Лале</p>
+    <nav aria-label="Меню внизу страницы">
+    <a href="index.html" aria-current="page">Главная</a>
+    <a href="katalog.html">Каталог</a>
+    <a href="index.html#size">Размер</a>
+    <a href="index.html#delivery">Доставка</a>
+    </nav>
+    <div id="contacts"></div>
+    <p id="sampleNote">Фотографии для примера</p>
+    <p id="year"></p>
+  </div>
+</footer>
+
+<noscript><p class="wrap">Чтобы увидеть каталог, включите JavaScript в браузере.</p></noscript>
+<script src="products.js"></script>
+<script src="okna.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

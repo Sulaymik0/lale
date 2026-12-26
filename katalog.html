@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог колец | Лале</title>
+<meta name="description" content="Каталог мужских и женских колец: помолвочные, обручальные, печатки и перстни с камнем.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="ogee" clipPathUnits="objectBoundingBox"><path d="M0 1V.3C0 .2.1.15.24.105C.37.065.46.045.5 0C.54.045.63.065.76.105C.9.15 1 .2 1 .3V1Z"/></clipPath></svg>
+<a class="skip" href="#catalog">Перейти к каталогу</a>
+
+<header class="top">
+  <a class="logo" href="index.html" data-shop-name>Лале</a>
+  <nav aria-label="Главное меню">
+    <a href="index.html">Главная</a>
+    <a href="katalog.html" aria-current="page">Каталог</a>
+    <a href="index.html#size">Размер</a>
+    <a href="index.html#delivery">Доставка</a>
+  </nav>
+  <button class="cart-btn" id="cartOpen" type="button">Корзина <span id="cartCount" hidden></span></button>
+</header>
+
+<main id="home">
+  <section class="wrap" id="catalog">
+    <h1>Каталог</h1>
+    <div class="filters">
+      <div class="seg" role="group" aria-label="Для кого">
+        <button type="button" data-g="all" aria-pressed="true">Все</button>
+        <button type="button" data-g="women" aria-pressed="false">Женские</button>
+        <button type="button" data-g="men" aria-pressed="false">Мужские</button>
+      </div>
+      <details class="more">
+        <summary id="more">Фильтры</summary>
+        <div class="more-in">
+      <label for="fType">Тип
+        <select id="fType">
+          <option value="all">Все типы</option>
+          <option value="engagement">Помолвочные</option>
+          <option value="wedding">Обручальные</option>
+          <option value="everyday">На каждый день</option>
+          <option value="signet">Печатки</option>
+          <option value="stone">Перстни с камнем</option>
+        </select>
+      </label>
+      <label for="fMetal">Металл
+        <select id="fMetal">
+          <option value="all">Любой</option>
+          <option value="yellow">Жёлтое золото</option>
+          <option value="white">Белое золото</option>
+          <option value="rose">Розовое золото</option>
+          <option value="silver">Серебро</option>
+          <option value="other">Другие металлы</option>
+        </select>
+      </label>
+      <label for="fSort">Порядок
+        <select id="fSort">
+          <option value="default">Как в витрине</option>
+          <option value="asc">Сначала дешевле</option>
+          <option value="desc">Сначала дороже</option>
+        </select>
+      </label>
+      <div class="seg" role="group" aria-label="Вид каталога">
+        <button type="button" data-view="rows" aria-pressed="true">Рядами</button>
+        <button type="button" data-view="wall" aria-pressed="false">Стеной</button>
+      </div>
+        </div>
+      </details>
+    </div>
+    <p id="found" class="vh" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <div class="none" id="none" hidden>
+      <p>Таких колец нет. Попробуйте другой металл или тип.</p>
+      <button class="btn" id="reset" type="button">Сбросить фильтры</button>
+    </div>
+  </section>
+</main>
+
+<div class="city" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <p class="logo" data-shop-name>Лале</p>
+    <nav aria-label="Меню внизу страницы">
+    <a href="index.html">Главная</a>
+    <a href="katalog.html" aria-current="page">Каталог</a>
+    <a href="index.html#size">Размер</a>
+    <a href="index.html#delivery">Доставка</a>
+    </nav>
+    <div id="contacts"></div>
+    <p id="sampleNote">Фотографии для примера</p>
+    <p id="year"></p>
+  </div>
+</footer>
+
+<noscript><p class="wrap">Чтобы увидеть каталог, включите JavaScript в браузере.</p></noscript>
+<script src="products.js"></script>
+<script src="okna.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
