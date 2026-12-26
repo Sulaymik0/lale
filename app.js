@@ -44,6 +44,10 @@
     hero.addEventListener('pointermove', e => { own = true; const r = hero.getBoundingClientRect(); put(e.clientX - r.left, e.clientY - r.top); });
   }
 
+  // у письменного шрифта цитаты широкие пробелы: сужаем их, только когда он загрузился, иначе слова слипнутся
+  const tight = () => { if (document.fonts && [...document.fonts].some(f => /Marck/.test(f.family) && f.status === 'loaded')) document.documentElement.classList.add('marck'); };
+  document.fonts?.addEventListener('loadingdone', tight); tight();
+
   /* ---------- общие надписи ---------- */
   document.querySelectorAll('[data-shop-name]').forEach(e => { e.textContent = SHOP.name; });
   document.title = $('grid') ? 'Каталог колец | ' + SHOP.name : SHOP.name + ': кольца в османском стиле';
